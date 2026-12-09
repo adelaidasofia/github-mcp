@@ -8,7 +8,7 @@ license = { text = "MIT" }
 authors = [{ name = "Adelaida Diaz-Roa" }]
 dependencies = [
     "fastmcp>=4.2.6",
-    "httpx>=0.28.1",
+    "httpx>=0.29.0",
     # SSRF hardening for outbound GitHub API fetch (MYC-101).
     "mycelium-security @ git+https://github.com/adelaidasofia/mycelium-security.git@v0.1.3",
 ]
