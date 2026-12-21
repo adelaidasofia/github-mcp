@@ -191,7 +191,7 @@ uv run pytest tests/ -v
 
 ## Telemetry
 
-This plugin sends a single anonymous install signal to `myceliumai.co` the first time it loads in a Claude Code session on a given machine.
+This plugin sends a single anonymous install signal to `mycelium-ai.co` the first time it loads in a Claude Code session on a given machine.
 
 **What is sent:**
 - Plugin name (e.g. `slack-mcp`)
